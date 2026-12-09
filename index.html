@@ -1,0 +1,2734 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposta Digital | Sintonia Neural</title>
+  <meta name="description" content="Conheça a proposta de estruturação e gestão digital da Sintonia Neural.">
+  <meta name="theme-color" content="#173D46">
+
+  <!-- Open Graph / Compartilhamento pelo WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Sintonia Neural">
+  <meta property="og:title" content="Proposta Digital | Sintonia Neural">
+  <meta property="og:description" content="Conheça a proposta de estruturação e gestão digital da Sintonia Neural.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Proposta Digital | Sintonia Neural">
+  <meta name="twitter:description" content="Conheça a proposta de estruturação e gestão digital da Sintonia Neural.">
+
+  <!-- Favicon embutido (SVG data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173D46'/%3E%3Cpath d='M15 41 C22 24, 30 24, 32 32 C34 40, 42 40, 49 23' fill='none' stroke='%23A6B8A5' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpath d='M18 23 C25 32, 39 32, 46 41' fill='none' stroke='%238B78B8' stroke-width='2' stroke-linecap='round' opacity='0.9'/%3E%3Ccircle cx='15' cy='41' r='3.6' fill='%23D98C78'/%3E%3Ccircle cx='32' cy='32' r='4.4' fill='%23D6B96F'/%3E%3Ccircle cx='49' cy='23' r='3.6' fill='%23F7F5EF'/%3E%3Ccircle cx='18' cy='23' r='2.8' fill='%238B78B8'/%3E%3Ccircle cx='46' cy='41' r='2.8' fill='%23A6B8A5'/%3E%3C/svg%3E">
+
+  <!-- Tipografia (com fallback elegante caso a conexão esteja lenta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos incorporados -->
+  <style>
+/* ==========================================================================
+   Sintonia Neural — Proposta Digital
+   Direção de arte refinada:
+   - 70% neutros e institucionais (Off-white, Bege, Azul-petróleo)
+   - 20% verdes e tons complementares (Verde #527C77, Verde-sálvia #A6B8A5)
+   - 10% acentos estratégicos (Lavanda #8B78B8, Terracota #D98C78, Dourado suave #D6B96F)
+   Foco em sofisticação editorial, acolhimento e leitura confortável (>= 18px).
+   ========================================================================== */
+
+:root {
+  /* 70% Neutros e institucionais */
+  --petrol: #173D46;
+  --petrol-dark: #0F2B32;
+  --petrol-soft: #21515C;
+  --offwhite: #F7F5EF;
+  --beige: #E8E1D5;
+  --beige-soft: #F2EDE4;
+  --white: #FFFFFF;
+  --surface: #FFFDF9;
+
+  /* 20% Verdes e complementares */
+  --sage: #527C77;
+  --sage-light: #A6B8A5;
+  --sage-tint: #ECF2EE;
+  --sage-border: rgba(82, 124, 119, 0.28);
+
+  /* 10% Pontos de cor estratégicos */
+  --lavender: #8B78B8;
+  --lavender-deep: #5B478A;
+  --lavender-tint: #F3EFFA;
+  --lavender-border: rgba(139, 120, 184, 0.34);
+
+  --terracotta: #D98C78;
+  --terracotta-deep: #9E4F3B;
+  --terracotta-tint: #FCF1ED;
+  --terracotta-border: rgba(217, 140, 120, 0.38);
+
+  --gold: #D6B96F;
+  --gold-hover: #E1C783;
+  --gold-deep: #8C6E28;
+  --gold-tint: #FAF5E7;
+  --gold-border: rgba(214, 185, 111, 0.48);
+
+  /* Tipografia e contraste */
+  --ink: #1B3036;
+  --ink-muted: #425A60;
+  --ink-on-dark: #F7F5EF;
+  --ink-on-dark-muted: #D8E2DF;
+
+  /* Bordas e sombras */
+  --border-light: rgba(23, 61, 70, 0.11);
+  --shadow-sm: 0 4px 18px rgba(23, 61, 70, 0.055);
+  --shadow-md: 0 14px 34px rgba(23, 61, 70, 0.09);
+  --shadow-lg: 0 22px 52px rgba(15, 43, 50, 0.18);
+
+  /* Espaçamento e raios */
+  --radius-sm: 12px;
+  --radius-md: 22px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1100px;
+  --header-height: 76px;
+
+  /* Fontes */
+  --font-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Transições */
+  --transition: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reset acessível */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.125rem; /* 18px mínimo para leitura confortável */
+  line-height: 1.72;
+  color: var(--ink);
+  background-color: var(--offwhite);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Foco visível para navegação por teclado */
+:focus-visible {
+  outline: 3px solid var(--lavender);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Link de pular para o conteúdo */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 2000;
+  background: var(--petrol);
+  color: var(--offwhite);
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 600;
+  transition: top var(--transition);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* ==========================================================================
+   Barra de progresso de leitura (assinatura cromática sutil)
+   ========================================================================== */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  z-index: 1200;
+  background: transparent;
+  pointer-events: none;
+}
+
+.reading-progress__bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--sage) 0%, var(--lavender) 42%, var(--terracotta) 74%, var(--gold) 100%);
+  transition: width 120ms linear;
+}
+
+/* ==========================================================================
+   Cabeçalho fixo e navegação simples
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(247, 245, 239, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.site-header__inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--petrol);
+  flex-shrink: 0;
+}
+
+.brand-mark__icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  box-shadow: 0 4px 12px rgba(23, 61, 70, 0.14);
+}
+
+.brand-mark__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-mark__name {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  color: var(--petrol);
+  letter-spacing: 0.01em;
+}
+
+.brand-mark__sub {
+  font-size: 0.8125rem;
+  color: var(--sage);
+  font-weight: 500;
+}
+
+.site-nav {
+  display: none;
+  align-items: center;
+  gap: 4px;
+}
+
+.site-nav__link {
+  text-decoration: none;
+  font-size: 0.96875rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  padding: 10px 15px;
+  border-radius: var(--radius-pill);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.site-nav__link:hover {
+  color: var(--petrol);
+  background-color: var(--beige);
+}
+
+.site-nav__link.is-active {
+  color: var(--petrol);
+  background-color: var(--beige);
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-print {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  min-height: 44px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-light);
+  background: var(--white);
+  color: var(--petrol);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
+}
+
+.btn-print:hover {
+  border-color: var(--sage);
+  background: var(--sage-tint);
+}
+
+.btn-print svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* Barra de atalhos rápida no celular (sem menu complexo) */
+.mobile-quicknav {
+  display: flex;
+  overflow-x: auto;
+  gap: 8px;
+  padding: 10px 20px 12px;
+  border-top: 1px solid rgba(23, 61, 70, 0.08);
+  background: rgba(247, 245, 239, 0.96);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.mobile-quicknav::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-quicknav__link {
+  flex: 0 0 auto;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--petrol);
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.mobile-quicknav__link.is-active {
+  background: var(--petrol);
+  color: var(--offwhite);
+  border-color: var(--petrol);
+}
+
+/* ==========================================================================
+   Utilitários de layout, seções e tipografia editorial
+   ========================================================================== */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  position: relative;
+  padding: 76px 0;
+  scroll-margin-top: calc(var(--header-height) + 46px);
+}
+
+.section--warm {
+  background-color: var(--beige-soft);
+}
+
+.section--stage-two {
+  background: linear-gradient(180deg, #F4F1F8 0%, var(--beige-soft) 100%);
+  border-top: 1px solid rgba(139, 120, 184, 0.22);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.section--surface {
+  background-color: var(--surface);
+}
+
+.section-header {
+  max-width: 780px;
+  margin-bottom: 46px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--sage);
+  letter-spacing: 0.025em;
+  margin: 0 0 14px;
+}
+
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 26px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 3px;
+}
+
+.eyebrow--lavender {
+  color: var(--lavender-deep);
+}
+
+.eyebrow--lavender::before {
+  background: var(--lavender);
+}
+
+.eyebrow--terracotta {
+  color: var(--terracotta-deep);
+}
+
+.eyebrow--terracotta::before {
+  background: var(--terracotta);
+}
+
+.eyebrow--sage {
+  color: var(--sage);
+}
+
+.eyebrow--sage::before {
+  background: var(--sage);
+}
+
+/* Ornamento discreto de pontos da identidade */
+.palette-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.palette-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.palette-dots span:nth-child(1) { background: var(--sage-light); }
+.palette-dots span:nth-child(2) { background: var(--lavender); }
+.palette-dots span:nth-child(3) { background: var(--terracotta); }
+.palette-dots span:nth-child(4) { background: var(--gold); }
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--petrol);
+  margin-top: 0;
+  line-height: 1.18;
+  letter-spacing: -0.005em;
+}
+
+h2 {
+  font-size: clamp(2.05rem, 4.5vw, 2.95rem);
+  margin-bottom: 18px;
+}
+
+h3 {
+  font-size: clamp(1.45rem, 2.8vw, 1.75rem);
+  margin-bottom: 12px;
+}
+
+.lead {
+  font-size: 1.2rem;
+  line-height: 1.74;
+  color: var(--ink-muted);
+  margin: 0 0 18px;
+}
+
+.lead:last-child {
+  margin-bottom: 0;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* Botões principais — grandes, táteis e fáceis de identificar */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 14px 24px;
+  border-radius: var(--radius-pill);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition), border-color var(--transition);
+  text-align: center;
+}
+
+.btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.btn--primary {
+  background: var(--gold);
+  color: var(--petrol-dark);
+  box-shadow: 0 10px 26px rgba(214, 185, 111, 0.3);
+}
+
+.btn--primary:hover {
+  background: var(--gold-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(214, 185, 111, 0.4);
+}
+
+.btn--petrol {
+  background: var(--petrol);
+  color: var(--offwhite);
+  box-shadow: 0 10px 24px rgba(23, 61, 70, 0.22);
+}
+
+.btn--petrol:hover {
+  background: var(--petrol-dark);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   SEÇÃO 1 — CAPA (Hero editorial)
+   ========================================================================== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(142deg, var(--petrol-dark) 0%, var(--petrol) 56%, #1D4B55 100%);
+  color: var(--ink-on-dark);
+  padding: 68px 0 82px;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 84% 18%, rgba(139, 120, 184, 0.22) 0%, transparent 42%),
+    radial-gradient(circle at 72% 84%, rgba(217, 140, 120, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 12% 82%, rgba(214, 185, 111, 0.14) 0%, transparent 44%);
+  pointer-events: none;
+}
+
+.hero__grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  color: var(--gold);
+  background: rgba(214, 185, 111, 0.12);
+  border: 1px solid rgba(214, 185, 111, 0.42);
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 20px;
+}
+
+.hero__badge::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--terracotta);
+  flex-shrink: 0;
+}
+
+.hero__recipient {
+  font-size: 1.0625rem;
+  color: var(--sage-light);
+  margin: 0 0 22px;
+  font-weight: 500;
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.85rem, 7.6vw, 4.5rem);
+  color: var(--offwhite);
+  line-height: 1.06;
+  margin-bottom: 16px;
+}
+
+.hero__subtitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  color: var(--gold);
+  line-height: 1.32;
+  margin: 0 0 22px;
+}
+
+.hero__text {
+  font-size: 1.1875rem;
+  line-height: 1.76;
+  color: var(--ink-on-dark-muted);
+  max-width: 580px;
+  margin: 0 0 36px;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.hero__artwork {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__art-card {
+  width: 100%;
+  max-width: 450px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.065) 0%, rgba(255, 255, 255, 0.025) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 24px 54px rgba(9, 27, 32, 0.28);
+}
+
+.hero__svg {
+  width: 100%;
+  height: auto;
+}
+
+.hero__art-caption {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(166, 184, 165, 0.22);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9375rem;
+  color: var(--ink-on-dark-muted);
+}
+
+.hero__art-caption strong {
+  color: var(--offwhite);
+  font-weight: 600;
+}
+
+/* Animação sutil dos nós neurais */
+@keyframes pulseSoft {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.neural-node-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulseSoft 5s ease-in-out infinite;
+}
+
+.neural-node-pulse--delay {
+  animation-delay: 2s;
+}
+
+/* ==========================================================================
+   SEÇÃO 2 — O MOMENTO (3 Cards com acentos cromáticos sutis)
+   ========================================================================== */
+.story-text {
+  max-width: 760px;
+  margin-bottom: 48px;
+}
+
+.story-text p {
+  font-size: 1.1875rem;
+  line-height: 1.76;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+
+.cards-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.feature-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-top: 4px solid var(--sage);
+  border-radius: var(--radius-md);
+  padding: 34px 28px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.feature-card--lavender {
+  border-top-color: var(--lavender);
+}
+
+.feature-card--sage {
+  border-top-color: var(--sage);
+}
+
+.feature-card--terracotta {
+  border-top-color: var(--terracotta);
+}
+
+.feature-card__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  padding: 6px 15px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 18px;
+  color: var(--sage);
+  background: var(--sage-tint);
+  border: 1px solid var(--sage-border);
+}
+
+.feature-card--lavender .feature-card__number {
+  color: var(--lavender-deep);
+  background: var(--lavender-tint);
+  border-color: var(--lavender-border);
+}
+
+.feature-card--terracotta .feature-card__number {
+  color: var(--terracotta-deep);
+  background: var(--terracotta-tint);
+  border-color: var(--terracotta-border);
+}
+
+.feature-card__title {
+  font-size: 1.62rem;
+  margin-bottom: 12px;
+}
+
+.feature-card__text {
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   SEÇÃO 3 — OS 4 PILARES (Ícones com acentos coordenados)
+   ========================================================================== */
+.cards-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.pillar-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 34px 30px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.pillar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.icon-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--sage-tint);
+  color: var(--petrol);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--sage-border);
+  flex-shrink: 0;
+}
+
+.icon-badge--lavender {
+  background: var(--lavender-tint);
+  color: var(--lavender-deep);
+  border-color: var(--lavender-border);
+}
+
+.icon-badge--terracotta {
+  background: var(--terracotta-tint);
+  color: var(--terracotta-deep);
+  border-color: var(--terracotta-border);
+}
+
+.icon-badge--gold {
+  background: var(--gold-tint);
+  color: var(--gold-deep);
+  border-color: var(--gold-border);
+}
+
+.icon-badge svg {
+  width: 26px;
+  height: 26px;
+}
+
+.pillar-card__title {
+  margin-bottom: 4px;
+}
+
+.pillar-card__text {
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   SEÇÃO 4 — ETAPA 1: ESTRUTURAÇÃO DIGITAL
+   ========================================================================== */
+.stage-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 16px;
+}
+
+.stage-pill--one {
+  background: var(--petrol);
+  color: var(--offwhite);
+}
+
+.stage-pill--one::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.stage-pill--two {
+  background: var(--lavender-tint);
+  color: var(--lavender-deep);
+  border: 1px solid var(--lavender-border);
+}
+
+.stage-pill--two::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--lavender);
+}
+
+.deliverable-card {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 34px 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.deliverable-card__head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.deliverable-card__title {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 34px;
+  color: var(--ink);
+  line-height: 1.62;
+}
+
+.check-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--sage-tint);
+  border: 1.5px solid var(--sage);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23173D46' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5 L6.5 11.5 L12.5 5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 13px 13px;
+}
+
+.check-list--lavender li::before {
+  background-color: var(--lavender-tint);
+  border-color: var(--lavender);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235B478A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5 L6.5 11.5 L12.5 5'/%3E%3C/svg%3E");
+}
+
+.check-list--terracotta li::before {
+  background-color: var(--terracotta-tint);
+  border-color: var(--terracotta);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%239E4F3B' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5 L6.5 11.5 L12.5 5'/%3E%3C/svg%3E");
+}
+
+/* Caixa de destaque de investimento da Etapa 1 */
+.investment-highlight {
+  position: relative;
+  overflow: hidden;
+  margin-top: 44px;
+  background: linear-gradient(135deg, var(--petrol-dark) 0%, var(--petrol) 62%, #1E4C56 100%);
+  color: var(--ink-on-dark);
+  border-radius: var(--radius-lg);
+  padding: 32px 20px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(214, 185, 111, 0.36);
+}
+
+.investment-highlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 90% 15%, rgba(217, 140, 120, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 12% 90%, rgba(139, 120, 184, 0.16) 0%, transparent 42%);
+  pointer-events: none;
+}
+
+.investment-highlight__grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.investment-highlight__tag {
+  display: inline-block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--gold);
+  background: rgba(214, 185, 111, 0.14);
+  border: 1px solid rgba(214, 185, 111, 0.4);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 14px;
+}
+
+.investment-highlight__title {
+  color: var(--offwhite);
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  margin-bottom: 10px;
+}
+
+.investment-highlight__price {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5.8vw, 3.5rem);
+  color: var(--gold);
+  line-height: 1.12;
+  margin-bottom: 18px;
+}
+
+.investment-highlight__unit {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: var(--ink-on-dark-muted);
+  vertical-align: middle;
+}
+
+.investment-highlight__details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--ink-on-dark-muted);
+  font-size: 1.0625rem;
+}
+
+.investment-highlight__details strong {
+  color: var(--offwhite);
+}
+
+.investment-highlight__cta-box {
+  background: rgba(255, 255, 255, 0.065);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-md);
+  padding: 22px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  backdrop-filter: blur(6px);
+}
+
+.investment-highlight__cta-label {
+  font-size: 1rem;
+  color: var(--offwhite);
+  font-weight: 600;
+  margin: 0;
+}
+
+.investment-highlight__note {
+  font-size: 0.9375rem;
+  line-height: 1.62;
+  color: var(--ink-on-dark-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   SEÇÃO 5 — ETAPA 2: GESTÃO MENSAL (Identidade visual distinta da Etapa 1)
+   ========================================================================== */
+.monthly-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.monthly-deliverables {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-top: 4px solid var(--lavender);
+  border-radius: var(--radius-md);
+  padding: 34px 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.monthly-deliverables__title {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.check-list--two-col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px 28px;
+}
+
+.monthly-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.price-card {
+  background: var(--white);
+  border: 1px solid var(--lavender-border);
+  border-top: 4px solid var(--lavender);
+  border-radius: var(--radius-md);
+  padding: 30px 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.price-card__label {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--lavender-deep);
+  margin-bottom: 8px;
+}
+
+.price-card__value {
+  font-family: var(--font-display);
+  font-size: 2.35rem;
+  color: var(--petrol);
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.price-card__unit {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.price-card__period {
+  font-size: 1.0625rem;
+  color: var(--ink-muted);
+  margin-bottom: 16px;
+}
+
+.price-card__meta {
+  padding-top: 16px;
+  border-top: 1px solid var(--border-light);
+  font-size: 1.0625rem;
+  color: var(--ink);
+  margin: 0;
+}
+
+/* Aviso de escolha livre — acolhedor em terracota e dourado suave */
+.choice-callout {
+  background: linear-gradient(155deg, var(--terracotta-tint) 0%, var(--gold-tint) 100%);
+  border: 1px solid var(--terracotta-border);
+  border-left: 5px solid var(--terracotta);
+  border-radius: var(--radius-md);
+  padding: 28px 26px;
+}
+
+.choice-callout__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.48rem;
+  color: var(--petrol);
+  margin-bottom: 14px;
+}
+
+.choice-callout p {
+  font-size: 1.0625rem;
+  line-height: 1.68;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.choice-callout p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   SEÇÃO 6 — INVESTIMENTO POR ETAPAS (Cards independentes e equilibrados)
+   ========================================================================== */
+.timeline {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 26px;
+  position: relative;
+}
+
+.timeline-step {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 36px 30px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.timeline-step--primary {
+  border-color: rgba(23, 61, 70, 0.22);
+  border-top: 5px solid var(--petrol);
+  box-shadow: var(--shadow-md);
+  background: linear-gradient(180deg, var(--surface) 0%, var(--white) 100%);
+}
+
+.timeline-step--optional {
+  border: 1px solid var(--lavender-border);
+  border-top: 4px solid var(--lavender);
+  background: linear-gradient(180deg, #FAF8FC 0%, var(--white) 100%);
+  box-shadow: var(--shadow-sm);
+}
+
+.timeline-step__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.step-badge {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+}
+
+.step-badge--petrol {
+  background: var(--petrol);
+  color: var(--offwhite);
+}
+
+.step-badge--lavender {
+  background: var(--lavender-tint);
+  color: var(--lavender-deep);
+  border: 1px solid var(--lavender-border);
+}
+
+.step-status {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--sage);
+}
+
+.step-status--optional {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--lavender-deep);
+  background: var(--lavender-tint);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.timeline-step__title {
+  font-size: 1.55rem;
+  margin-bottom: 14px;
+}
+
+.timeline-step__price {
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 4.5vw, 2.8rem);
+  color: var(--petrol);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.timeline-step__price--monthly {
+  font-size: clamp(2.05rem, 4vw, 2.45rem);
+  color: var(--petrol-soft);
+}
+
+.timeline-step__unit {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  margin-left: 6px;
+}
+
+.timeline-step__body {
+  font-size: 1.0625rem;
+  line-height: 1.68;
+  color: var(--ink);
+  margin: 0;
+}
+
+.timeline-step__foot {
+  padding-top: 18px;
+  border-top: 1px solid var(--border-light);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   SEÇÃO 7 — COMO VAMOS TRABALHAR JUNTOS
+   ========================================================================== */
+.collab-card {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 34px 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.collab-card--team {
+  border-top: 4px solid var(--sage);
+}
+
+.collab-card--client {
+  border-top: 4px solid var(--terracotta);
+}
+
+.collab-card__label {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--sage);
+  margin-bottom: 6px;
+}
+
+.collab-card--client .collab-card__label {
+  color: var(--terracotta-deep);
+}
+
+.collab-card__title {
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.quote-banner {
+  margin-top: 34px;
+  background: linear-gradient(135deg, var(--petrol-dark) 0%, var(--petrol) 100%);
+  color: var(--offwhite);
+  border-radius: var(--radius-md);
+  padding: 38px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(214, 185, 111, 0.28);
+}
+
+.quote-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 12% 50%, rgba(139, 120, 184, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 88% 50%, rgba(217, 140, 120, 0.14) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+.quote-banner__ornament {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.quote-banner p {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: clamp(1.42rem, 3vw, 1.98rem);
+  line-height: 1.42;
+  color: var(--offwhite);
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   SEÇÃO 8 — O QUE NÃO ESTÁ INCLUÍDO
+   ========================================================================== */
+.excluded-box {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--terracotta);
+  border-radius: var(--radius-md);
+  padding: 34px 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.excluded-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px 32px;
+}
+
+.excluded-list li {
+  position: relative;
+  padding-left: 30px;
+  color: var(--ink);
+  line-height: 1.62;
+}
+
+.excluded-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 14px;
+  height: 2.5px;
+  background: var(--terracotta);
+  border-radius: 3px;
+}
+
+/* ==========================================================================
+   SEÇÃO 9 — RESULTADOS QUE BUSCAMOS
+   ========================================================================== */
+.result-card {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 28px 26px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.result-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.result-card__text {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--petrol);
+  line-height: 1.56;
+  margin: 4px 0 0;
+}
+
+.transparency-note {
+  margin-top: 32px;
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--lavender);
+  border-radius: var(--radius-sm);
+  padding: 22px 24px;
+  font-size: 1.0625rem;
+  line-height: 1.68;
+  color: var(--ink-muted);
+}
+
+.transparency-note strong {
+  color: var(--petrol);
+}
+
+/* ==========================================================================
+   SEÇÃO 10 — ENCERRAMENTO
+   ========================================================================== */
+.closing {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(150deg, var(--petrol-dark) 0%, var(--petrol) 60%, #1E4C56 100%);
+  color: var(--ink-on-dark);
+  padding: 88px 0;
+  scroll-margin-top: calc(var(--header-height) + 46px);
+}
+
+.closing::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(139, 120, 184, 0.2) 0%, transparent 44%),
+    radial-gradient(circle at 84% 78%, rgba(217, 140, 120, 0.16) 0%, transparent 44%),
+    radial-gradient(circle at 52% 10%, rgba(214, 185, 111, 0.12) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.closing__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.closing__ornament {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.closing__title {
+  color: var(--offwhite);
+  font-size: clamp(2.15rem, 5vw, 3.15rem);
+  margin-bottom: 24px;
+}
+
+.closing__text {
+  font-size: 1.1875rem;
+  line-height: 1.78;
+  color: var(--ink-on-dark-muted);
+  margin-bottom: 18px;
+}
+
+.closing__cta-wrap {
+  margin: 40px auto 46px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.closing__payment-note {
+  max-width: 560px;
+  font-size: 0.9375rem;
+  line-height: 1.62;
+  color: var(--ink-on-dark-muted);
+  margin: 0;
+}
+
+.closing__signature {
+  padding-top: 34px;
+  border-top: 1px solid rgba(166, 184, 165, 0.25);
+}
+
+.closing__brand {
+  font-family: var(--font-display);
+  font-size: 2.05rem;
+  color: var(--offwhite);
+  margin-bottom: 6px;
+}
+
+.closing__tagline {
+  font-size: 1.125rem;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.closing__dedicated {
+  font-size: 1rem;
+  color: var(--ink-on-dark-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   Rodapé
+   ========================================================================== */
+.site-footer {
+  background: var(--petrol-dark);
+  color: var(--ink-on-dark-muted);
+  border-top: 1px solid rgba(166, 184, 165, 0.16);
+  padding: 28px 0;
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: center;
+  font-size: 0.96875rem;
+}
+
+.site-footer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.footer-link {
+  background: none;
+  border: none;
+  padding: 6px 10px;
+  color: var(--sage-light);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: 0.96875rem;
+  transition: color var(--transition);
+}
+
+.footer-link:hover {
+  color: var(--offwhite);
+}
+
+/* ==========================================================================
+   Botão flutuante de voltar ao topo
+   ========================================================================== */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid rgba(214, 185, 111, 0.58);
+  background: var(--petrol);
+  color: var(--offwhite);
+  font-size: 0.96875rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity var(--transition), transform var(--transition), visibility var(--transition), background-color var(--transition);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--petrol-dark);
+}
+
+.back-to-top svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ==========================================================================
+   Microanimações discretas de entrada (progressive enhancement)
+   ========================================================================== */
+.js-enabled [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 560ms ease, transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.js-enabled [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   Responsividade (Tablet & Desktop)
+   ========================================================================== */
+@media (min-width: 720px) {
+  body {
+    font-size: 1.15625rem; /* ~18.5px */
+  }
+
+  .btn {
+    padding: 16px 32px;
+    font-size: 1.125rem;
+    min-height: 58px;
+    gap: 12px;
+  }
+
+  .investment-highlight {
+    padding: 40px 32px;
+  }
+
+  .investment-highlight__cta-box {
+    padding: 28px;
+  }
+
+  .container {
+    padding: 0 32px;
+  }
+
+  .section {
+    padding: 96px 0;
+  }
+
+  .cards-grid-2,
+  .timeline,
+  .check-list--two-col,
+  .excluded-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-footer__inner {
+    flex-direction: row;
+    text-align: left;
+  }
+}
+
+@media (min-width: 960px) {
+  .site-nav {
+    display: flex;
+  }
+
+  .mobile-quicknav {
+    display: none;
+  }
+
+  .section {
+    scroll-margin-top: calc(var(--header-height) + 12px);
+  }
+
+  .hero {
+    padding: 90px 0 104px;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1.14fr 0.86fr;
+    gap: 56px;
+  }
+
+  .cards-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .investment-highlight {
+    padding: 48px 46px;
+  }
+
+  .investment-highlight__grid {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 44px;
+  }
+
+  .monthly-layout {
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 32px;
+  }
+}
+
+/* ==========================================================================
+   Preferência por redução de movimento
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .js-enabled [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ==========================================================================
+   Versão para impressão / Salvar como PDF
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm 14mm;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #1A2B30 !important;
+    font-size: 11pt !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Ocultar menus, botões de pagamento, barra de progresso e elementos interativos */
+  .reading-progress,
+  .site-header,
+  .mobile-quicknav,
+  .back-to-top,
+  .no-print,
+  .btn,
+  .hero__actions,
+  .investment-highlight__cta-box,
+  .closing__cta-wrap,
+  .site-footer__actions,
+  .palette-dots,
+  .quote-banner__ornament,
+  .closing__ornament {
+    display: none !important;
+  }
+
+  .js-enabled [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .section,
+  .section--stage-two,
+  .hero,
+  .closing {
+    padding: 20pt 0 !important;
+    background: #FFFFFF !important;
+    color: #1A2B30 !important;
+    border: none !important;
+  }
+
+  .hero {
+    border-bottom: 2px solid #173D46 !important;
+    margin-bottom: 16pt;
+  }
+
+  .hero::before,
+  .closing::before,
+  .investment-highlight::before,
+  .quote-banner::after {
+    display: none !important;
+  }
+
+  .hero__title,
+  .hero__subtitle,
+  .closing__title,
+  .closing__brand,
+  h1,
+  h2,
+  h3 {
+    color: #173D46 !important;
+  }
+
+  .hero__text,
+  .hero__recipient,
+  .closing__text,
+  .closing__dedicated {
+    color: #2E4248 !important;
+  }
+
+  .hero__badge,
+  .stage-pill {
+    border: 1px solid #173D46 !important;
+    color: #173D46 !important;
+    background: transparent !important;
+  }
+
+  .hero__artwork {
+    display: none !important;
+  }
+
+  .feature-card,
+  .pillar-card,
+  .deliverable-card,
+  .monthly-deliverables,
+  .price-card,
+  .choice-callout,
+  .timeline-step,
+  .collab-card,
+  .excluded-box,
+  .result-card,
+  .investment-highlight,
+  .quote-banner,
+  .transparency-note {
+    background: #FFFFFF !important;
+    color: #1A2B30 !important;
+    border: 1px solid #C8D2CF !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    padding: 14pt !important;
+  }
+
+  .investment-highlight__title,
+  .investment-highlight__price,
+  .investment-highlight__details,
+  .investment-highlight__details strong,
+  .quote-banner p {
+    color: #173D46 !important;
+  }
+
+  .cards-grid-3 {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 10pt !important;
+  }
+
+  .cards-grid-2,
+  .timeline,
+  .check-list--two-col,
+  .excluded-list {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10pt !important;
+  }
+
+  .site-footer {
+    background: #FFFFFF !important;
+    color: #42595F !important;
+    border-top: 1px solid #C8D2CF !important;
+    padding: 12pt 0 0 !important;
+  }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- Indicador sutil de progresso da leitura -->
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar" id="reading-progress-bar"></div>
+  </div>
+
+  <!-- Cabeçalho fixo com navegação simples -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <a href="#inicio" class="brand-mark" aria-label="Sintonia Neural — Início da proposta">
+        <svg class="brand-mark__icon" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <rect width="64" height="64" rx="16" fill="#173D46"/>
+          <path d="M15 41 C22 24, 30 24, 32 32 C34 40, 42 40, 49 23" fill="none" stroke="#A6B8A5" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M18 23 C25 32, 39 32, 46 41" fill="none" stroke="#8B78B8" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+          <circle cx="15" cy="41" r="3.6" fill="#D98C78"/>
+          <circle cx="32" cy="32" r="4.4" fill="#D6B96F"/>
+          <circle cx="49" cy="23" r="3.6" fill="#F7F5EF"/>
+          <circle cx="18" cy="23" r="2.8" fill="#8B78B8"/>
+          <circle cx="46" cy="41" r="2.8" fill="#A6B8A5"/>
+        </svg>
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">Sintonia Neural</span>
+          <span class="brand-mark__sub">Proposta Digital</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#momento" class="site-nav__link">O Momento</a>
+        <a href="#etapa-1" class="site-nav__link">Etapa 1</a>
+        <a href="#etapa-2" class="site-nav__link">Etapa 2</a>
+        <a href="#investimento" class="site-nav__link">Investimento</a>
+        <a href="#como-funciona" class="site-nav__link">Parceria</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-print" data-action="print" aria-label="Imprimir ou salvar esta proposta em PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Salvar PDF</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Atalhos rápidos no celular -->
+    <nav class="mobile-quicknav" aria-label="Atalhos das seções">
+      <a href="#momento" class="mobile-quicknav__link">O Momento</a>
+      <a href="#construir" class="mobile-quicknav__link">Pilares</a>
+      <a href="#etapa-1" class="mobile-quicknav__link">Etapa 1</a>
+      <a href="#etapa-2" class="mobile-quicknav__link">Etapa 2</a>
+      <a href="#investimento" class="mobile-quicknav__link">Investimento</a>
+      <a href="#como-funciona" class="mobile-quicknav__link">Parceria</a>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- ====================================================================
+         SEÇÃO 1 — CAPA
+         ==================================================================== -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <p class="hero__badge">PROPOSTA DE ESTRUTURAÇÃO E GESTÃO DIGITAL</p>
+            <p class="hero__recipient">Preparada especialmente para Rosane Menezes.</p>
+            <h1 id="hero-title" class="hero__title">Sintonia Neural</h1>
+            <p class="hero__subtitle">Uma nova etapa. Uma presença digital mais forte.</p>
+            <p class="hero__text">
+              Uma proposta para transformar conhecimento, experiência e propósito em uma comunicação profissional, capaz de aproximar a Sintonia Neural das pessoas que precisam conhecer seu trabalho.
+            </p>
+            <div class="hero__actions">
+              <a href="#momento" class="btn btn--primary">
+                <span>Conhecer a proposta</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__artwork" aria-hidden="true">
+            <div class="hero__art-card">
+              <svg class="hero__svg" viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="glowLavender" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#8B78B8" stop-opacity="0.34"/>
+                    <stop offset="100%" stop-color="#8B78B8" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="glowTerracotta" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#D98C78" stop-opacity="0.28"/>
+                    <stop offset="100%" stop-color="#D98C78" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#D6B96F" stop-opacity="0.3"/>
+                    <stop offset="100%" stop-color="#D6B96F" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+
+                <!-- Formas orgânicas suaves de equilíbrio e acolhimento -->
+                <circle cx="255" cy="112" r="108" fill="url(#glowLavender)"/>
+                <circle cx="118" cy="212" r="96" fill="url(#glowTerracotta)"/>
+                <circle cx="212" cy="176" r="100" fill="url(#glowGold)"/>
+
+                <!-- Órbitas delicadas de movimento e conexão -->
+                <ellipse cx="200" cy="160" rx="160" ry="96" transform="rotate(-14 200 160)" stroke="#A6B8A5" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="4 6"/>
+                <ellipse cx="200" cy="160" rx="124" ry="74" transform="rotate(18 200 160)" stroke="#D6B96F" stroke-opacity="0.3" stroke-width="1.2"/>
+                <path d="M56 158 C110 88, 290 88, 344 158" stroke="#8B78B8" stroke-opacity="0.32" stroke-width="1.2" stroke-linecap="round"/>
+
+                <!-- Caminhos de conexões neurais fluidas -->
+                <path d="M54 222 C108 198, 134 110, 200 156 C258 196, 294 114, 348 92" stroke="#F7F5EF" stroke-opacity="0.82" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M72 106 C132 138, 162 214, 232 198 C286 186, 312 146, 344 198" stroke="#A6B8A5" stroke-opacity="0.86" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M120 258 C156 202, 208 164, 248 92" stroke="#8B78B8" stroke-opacity="0.85" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M118 112 C164 96, 212 106, 248 92" stroke="#D98C78" stroke-opacity="0.82" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M200 156 C224 142, 266 144, 298 158" stroke="#D6B96F" stroke-opacity="0.72" stroke-width="1.5" stroke-linecap="round"/>
+
+                <!-- Nós cromáticos estratégicos -->
+                <circle cx="54" cy="222" r="6" fill="#D98C78"/>
+                <circle cx="72" cy="106" r="5.5" fill="#8B78B8"/>
+                <circle cx="120" cy="258" r="5.5" fill="#A6B8A5"/>
+                <circle cx="248" cy="92" r="7" fill="#8B78B8"/>
+                <circle cx="298" cy="158" r="5.5" fill="#D98C78"/>
+                <circle cx="348" cy="92" r="6" fill="#F7F5EF"/>
+                <circle cx="344" cy="198" r="5.5" fill="#A6B8A5"/>
+
+                <!-- Nó central luminoso -->
+                <circle cx="200" cy="156" r="19" fill="#D6B96F" fill-opacity="0.22" class="neural-node-pulse"/>
+                <circle cx="200" cy="156" r="9.5" fill="#D6B96F"/>
+                <circle cx="200" cy="156" r="4" fill="#F7F5EF"/>
+
+                <!-- Nó secundário pulsante -->
+                <circle cx="248" cy="92" r="14" fill="#8B78B8" fill-opacity="0.22" class="neural-node-pulse neural-node-pulse--delay"/>
+              </svg>
+              <div class="hero__art-caption">
+                <span><strong>Terapia Ocupacional</strong> &amp; Neuromodulação</span>
+                <span class="palette-dots" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 2 — O MOMENTO DA SINTONIA NEURAL
+         ==================================================================== -->
+    <section id="momento" class="section" aria-labelledby="titulo-momento">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--terracotta">O momento da Sintonia Neural</p>
+          <h2 id="titulo-momento">Toda boa história merece ser apresentada ao mundo.</h2>
+        </div>
+
+        <div class="story-text" data-reveal>
+          <p>A Sintonia Neural está iniciando uma nova fase.</p>
+          <p>
+            Com uma proposta que une a Terapia Ocupacional às possibilidades da neuromodulação não invasiva, existe uma oportunidade de construir uma presença profissional que apresente seus serviços, compartilhe conhecimento e alcance pessoas que podem se beneficiar desse trabalho.
+          </p>
+          <p>
+            Para isso, precisamos transformar essa proposta em uma comunicação clara, organizada e acessível.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="feature-card feature-card--lavender" data-reveal>
+            <span class="feature-card__number">01</span>
+            <h3 class="feature-card__title">Identidade</h3>
+            <p class="feature-card__text">
+              Uma marca com personalidade, clareza e uma comunicação que represente seu propósito.
+            </p>
+          </article>
+
+          <article class="feature-card feature-card--sage" data-reveal>
+            <span class="feature-card__number">02</span>
+            <h3 class="feature-card__title">Presença</h3>
+            <p class="feature-card__text">
+              Um Instagram organizado, com informações completas e canais de contato funcionando.
+            </p>
+          </article>
+
+          <article class="feature-card feature-card--terracotta" data-reveal>
+            <span class="feature-card__number">03</span>
+            <h3 class="feature-card__title">Conexão</h3>
+            <p class="feature-card__text">
+              Conteúdos que aproximem a Sintonia Neural de pacientes, familiares, profissionais e possíveis parceiros.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 3 — O QUE VAMOS CONSTRUIR
+         ==================================================================== -->
+    <section id="construir" class="section section--warm" aria-labelledby="titulo-construir">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--lavender">O que vamos construir</p>
+          <h2 id="titulo-construir">Mais do que publicar. Vamos construir uma presença digital.</h2>
+        </div>
+
+        <div class="cards-grid-2">
+          <article class="pillar-card" data-reveal>
+            <div class="icon-badge icon-badge--lavender" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Educação e conhecimento</h3>
+            <p class="pillar-card__text">
+              Conteúdos sobre saúde cerebral, funções cognitivas, neuroplasticidade, envelhecimento saudável e neuromodulação.
+            </p>
+          </article>
+
+          <article class="pillar-card" data-reveal>
+            <div class="icon-badge icon-badge--terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Serviços e atendimentos</h3>
+            <p class="pillar-card__text">
+              Apresentação da Terapia Ocupacional, avaliações, atendimentos individuais e domiciliares.
+            </p>
+          </article>
+
+          <article class="pillar-card" data-reveal>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Grupos e projetos</h3>
+            <p class="pillar-card__text">
+              Divulgação de atividades em condomínios, comunidades, grupos e iniciativas sociais.
+            </p>
+          </article>
+
+          <article class="pillar-card" data-reveal>
+            <div class="icon-badge icon-badge--gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="5"></circle>
+                <path d="M12 13v8"></path>
+                <path d="M8 17h8"></path>
+                <path d="M5 5l2 2"></path>
+                <path d="M19 5l-2 2"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Autoridade e relacionamento</h3>
+            <p class="pillar-card__text">
+              Apresentação da Sintonia Neural, trajetória profissional, tecnologias utilizadas e bastidores do trabalho.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 4 — ETAPA 1: ESTRUTURAÇÃO DIGITAL
+         ==================================================================== -->
+    <section id="etapa-1" class="section" aria-labelledby="titulo-etapa-1">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="stage-pill stage-pill--one">Etapa 1 · Estruturação Digital</span>
+          <h2 id="titulo-etapa-1">Primeiro, vamos organizar a casa.</h2>
+          <p class="lead">
+            A primeira etapa é preparar a Sintonia Neural para receber, informar e conectar pessoas.
+          </p>
+        </div>
+
+        <div class="cards-grid-2">
+          <!-- Categoria 1 -->
+          <article class="deliverable-card" data-reveal>
+            <div class="deliverable-card__head">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <h3 class="deliverable-card__title">Organização do Instagram</h3>
+            </div>
+            <ul class="check-list">
+              <li>Recuperação e organização do acesso à conta atual.</li>
+              <li>Revisão da biografia e do posicionamento.</li>
+              <li>Atualização dos canais de contato e agendamento.</li>
+              <li>Organização dos destaques.</li>
+              <li>Revisão dos links e informações disponíveis.</li>
+            </ul>
+          </article>
+
+          <!-- Categoria 2 -->
+          <article class="deliverable-card" data-reveal>
+            <div class="deliverable-card__head">
+              <div class="icon-badge icon-badge--lavender" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <line x1="12" y1="2" x2="12" y2="5"></line>
+                  <line x1="12" y1="19" x2="12" y2="22"></line>
+                  <line x1="2" y1="12" x2="5" y2="12"></line>
+                  <line x1="19" y1="12" x2="22" y2="12"></line>
+                </svg>
+              </div>
+              <h3 class="deliverable-card__title">Identidade e comunicação</h3>
+            </div>
+            <ul class="check-list check-list--lavender">
+              <li>Padronização da identidade visual.</li>
+              <li>Desenvolvimento de modelos de publicações.</li>
+              <li>Definição da linguagem da marca.</li>
+              <li>Organização dos conteúdos já existentes.</li>
+            </ul>
+          </article>
+
+          <!-- Categoria 3 -->
+          <article class="deliverable-card" data-reveal>
+            <div class="deliverable-card__head">
+              <div class="icon-badge icon-badge--terracotta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <h3 class="deliverable-card__title">Planejamento e conteúdo</h3>
+            </div>
+            <ul class="check-list check-list--terracotta">
+              <li>Definição dos pilares editoriais.</li>
+              <li>Calendário de publicações para 30 dias.</li>
+              <li>Criação de até 8 publicações iniciais.</li>
+              <li>Desenvolvimento de até 2 Reels com edição simples.</li>
+              <li>Criação de legendas e chamadas para ação.</li>
+              <li>Planejamento inicial de Stories.</li>
+            </ul>
+          </article>
+
+          <!-- Categoria 4 -->
+          <article class="deliverable-card" data-reveal>
+            <div class="deliverable-card__head">
+              <div class="icon-badge icon-badge--gold" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+              <h3 class="deliverable-card__title">Materiais complementares</h3>
+            </div>
+            <ul class="check-list">
+              <li>Cartão digital profissional.</li>
+              <li>Arte para divulgação impressa.</li>
+              <li>Orientação para divulgação em clínicas, condomínios e grupos profissionais.</li>
+              <li>Manual básico de identidade e comunicação.</li>
+              <li>Biblioteca de prompts para auxiliar na criação de conteúdos com inteligência artificial.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Destaque de investimento da Etapa 1 -->
+        <div class="investment-highlight" data-reveal>
+          <div class="investment-highlight__grid">
+            <div>
+              <span class="investment-highlight__tag">Etapa 1 · Contratação inicial independente</span>
+              <h3 class="investment-highlight__title">Investimento na implantação</h3>
+              <div class="investment-highlight__price">
+                R$ 2.000,00 <span class="investment-highlight__unit">— investimento único</span>
+              </div>
+              <div class="investment-highlight__details">
+                <p><strong>Contratação independente:</strong> esta etapa inicial pode ser contratada isoladamente, sem obrigação de seguir para o acompanhamento mensal.</p>
+                <p><strong>Condição de pagamento:</strong> até 5 parcelas de R$ 400,00, conforme condições acordadas.</p>
+                <p><strong>Prazo estimado:</strong> 30 dias, condicionado à liberação dos acessos e ao recebimento dos materiais necessários.</p>
+              </div>
+            </div>
+
+            <div class="investment-highlight__cta-box">
+              <p class="investment-highlight__cta-label">
+                Pagamento referente à etapa inicial de implantação (Etapa 1):
+              </p>
+              <a
+                href="https://mpago.la/2MRixRv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary"
+              >
+                <span>Quero começar meu projeto</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <p class="investment-highlight__note">
+                O pagamento é realizado em ambiente externo, pelo Mercado Pago. As condições de parcelamento e o valor devem ser conferidos na página de pagamento antes da confirmação.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 5 — ETAPA 2: GESTÃO MENSAL (Opcional)
+         ==================================================================== -->
+    <section id="etapa-2" class="section section--stage-two" aria-labelledby="titulo-etapa-2">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="stage-pill stage-pill--two">Etapa 2 · Gestão Mensal (Opcional)</span>
+          <h2 id="titulo-etapa-2">Depois de organizar, vamos manter a Sintonia Neural em movimento.</h2>
+          <p class="lead">
+            Com a estrutura inicial aprovada, podemos continuar cuidando da comunicação e da presença digital da marca.
+          </p>
+        </div>
+
+        <div class="monthly-layout">
+          <div class="monthly-deliverables" data-reveal>
+            <h3 class="monthly-deliverables__title">Entregas mensais previstas</h3>
+            <ul class="check-list check-list--lavender check-list--two-col">
+              <li>Planejamento mensal de conteúdo.</li>
+              <li>Até 12 publicações mensais no feed.</li>
+              <li>Até 4 Reels mensais, com edição simples.</li>
+              <li>Criação de legendas e chamadas para ação.</li>
+              <li>Planejamento e organização de Stories.</li>
+              <li>Desenvolvimento das artes e peças de comunicação.</li>
+              <li>Programação e publicação dos conteúdos.</li>
+              <li>Acompanhamento dos indicadores do Instagram.</li>
+              <li>Relatório mensal simplificado.</li>
+              <li>Reunião mensal de acompanhamento e alinhamento.</li>
+            </ul>
+          </div>
+
+          <aside class="monthly-sidebar" aria-label="Investimento e liberdade de escolha da Etapa 2">
+            <div class="price-card" data-reveal>
+              <p class="price-card__label">Continuidade opcional</p>
+              <div class="price-card__value">R$ 1.500,00 <span class="price-card__unit">/ mês</span></div>
+              <p class="price-card__period">Gestão e acompanhamento mensal</p>
+              <p class="price-card__meta">
+                Contrato de acompanhamento de três meses, formalizado apenas se você decidir continuar após a entrega inicial.
+              </p>
+            </div>
+
+            <div class="choice-callout" data-reveal>
+              <h3 class="choice-callout__title">A continuidade é uma escolha!</h3>
+              <p>
+                Após a conclusão da estruturação inicial, podemos avaliar juntas a continuidade do trabalho por meio de um contrato de acompanhamento de três meses.
+              </p>
+              <p>
+                Essa etapa é opcional e só será contratada caso você aprove a primeira entrega e tenha interesse em dar continuidade ao trabalho.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 6 — INVESTIMENTO POR ETAPAS
+         ==================================================================== -->
+    <section id="investimento" class="section" aria-labelledby="titulo-investimento">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">Investimento por etapas</p>
+          <h2 id="titulo-investimento">Um projeto pensado com tranquilidade, uma etapa de cada vez.</h2>
+          <p class="lead">
+            Você começa apenas pela estruturação digital. Depois de acompanhar a primeira entrega, decide com calma se deseja seguir com o acompanhamento mensal.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-step timeline-step--primary" data-reveal>
+            <div>
+              <div class="timeline-step__top">
+                <span class="step-badge step-badge--petrol">ETAPA 1</span>
+                <span class="step-status">Contratação inicial</span>
+              </div>
+              <h3 class="timeline-step__title">Estruturação Digital</h3>
+              <div class="timeline-step__price">
+                R$ 2.000,00
+                <span class="timeline-step__unit">investimento único</span>
+              </div>
+              <p class="timeline-step__body">
+                Esta é a contratação inicial do projeto. Realizamos toda a estruturação digital da Sintonia Neural e apresentamos a primeira entrega completa.
+              </p>
+            </div>
+            <div class="timeline-step__foot">
+              Pode ser contratada isoladamente, sem obrigação ou compromisso prévio com a etapa seguinte.
+            </div>
+          </article>
+
+          <article class="timeline-step timeline-step--optional" data-reveal>
+            <div>
+              <div class="timeline-step__top">
+                <span class="step-badge step-badge--lavender">ETAPA 2</span>
+                <span class="step-status step-status--optional">Continuidade opcional</span>
+              </div>
+              <h3 class="timeline-step__title">Gestão e acompanhamento mensal</h3>
+              <div class="timeline-step__price timeline-step__price--monthly">
+                R$ 1.500,00 <span class="timeline-step__unit">/ mês</span>
+              </div>
+              <p class="timeline-step__body">
+                Após a conclusão da estruturação inicial, podemos avaliar juntas a continuidade do trabalho por meio de um contrato de acompanhamento de três meses.
+              </p>
+            </div>
+            <div class="timeline-step__foot">
+              Essa etapa é opcional e só será contratada caso você aprove a primeira entrega e tenha interesse em dar continuidade ao trabalho.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 7 — COMO VAMOS TRABALHAR JUNTOS
+         ==================================================================== -->
+    <section id="como-funciona" class="section section--warm" aria-labelledby="titulo-parceria">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--sage">Como vamos trabalhar juntos</p>
+          <h2 id="titulo-parceria">Cada um cuida do que faz de melhor.</h2>
+        </div>
+
+        <div class="cards-grid-2">
+          <article class="collab-card collab-card--team" data-reveal>
+            <p class="collab-card__label">Nosso papel</p>
+            <h3 class="collab-card__title">Nossa equipe</h3>
+            <ul class="check-list">
+              <li>Planejamento estratégico.</li>
+              <li>Criação dos conteúdos.</li>
+              <li>Desenvolvimento das artes.</li>
+              <li>Edição dos vídeos enviados.</li>
+              <li>Organização do calendário.</li>
+              <li>Programação e publicação.</li>
+              <li>Acompanhamento dos resultados.</li>
+            </ul>
+          </article>
+
+          <article class="collab-card collab-card--client" data-reveal>
+            <p class="collab-card__label">Seu papel</p>
+            <h3 class="collab-card__title">Sintonia Neural</h3>
+            <ul class="check-list check-list--terracotta">
+              <li>Compartilhar informações técnicas.</li>
+              <li>Enviar fotos e vídeos.</li>
+              <li>Validar os conteúdos.</li>
+              <li>Informar alterações nos serviços e atendimentos.</li>
+              <li>Compartilhar novidades e experiências profissionais.</li>
+            </ul>
+          </article>
+        </div>
+
+        <blockquote class="quote-banner" data-reveal>
+          <div class="quote-banner__ornament" aria-hidden="true">
+            <span class="palette-dots">
+              <span></span><span></span><span></span><span></span>
+            </span>
+          </div>
+          <p>Você cuida dos atendimentos e do conhecimento técnico. Nós cuidamos de transformar tudo isso em comunicação.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 8 — O QUE NÃO ESTÁ INCLUÍDO
+         ==================================================================== -->
+    <section id="nao-incluido" class="section" aria-labelledby="titulo-nao-incluido">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--terracotta">O que não está incluído</p>
+          <h2 id="titulo-nao-incluido">Algumas atividades poderão ser contratadas separadamente.</h2>
+        </div>
+
+        <div class="excluded-box" data-reveal>
+          <ul class="excluded-list">
+            <li>Produção presencial de fotos e vídeos.</li>
+            <li>Deslocamentos e captação externa.</li>
+            <li>Investimento em anúncios e tráfego pago.</li>
+            <li>Atendimento diário às mensagens do Instagram e WhatsApp.</li>
+            <li>Impressão de cartões, panfletos e outros materiais.</li>
+            <li>Desenvolvimento de site.</li>
+            <li>Serviços extraordinários não previstos na proposta.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 9 — RESULTADOS QUE BUSCAMOS
+         ==================================================================== -->
+    <section id="resultados" class="section section--warm" aria-labelledby="titulo-resultados">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--lavender">Resultados que buscamos</p>
+          <h2 id="titulo-resultados">O que queremos alcançar juntos?</h2>
+        </div>
+
+        <div class="cards-grid-2">
+          <article class="result-card" data-reveal>
+            <div class="icon-badge icon-badge--lavender" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <p class="result-card__text">Uma marca com identidade e posicionamento claros.</p>
+          </article>
+
+          <article class="result-card" data-reveal>
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <p class="result-card__text">Um Instagram organizado e funcional.</p>
+          </article>
+
+          <article class="result-card" data-reveal>
+            <div class="icon-badge icon-badge--terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <p class="result-card__text">Mais visibilidade para os serviços.</p>
+          </article>
+
+          <article class="result-card" data-reveal>
+            <div class="icon-badge icon-badge--gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </div>
+            <p class="result-card__text">Mais oportunidades de contato, agendamento e parcerias.</p>
+          </article>
+        </div>
+
+        <div class="transparency-note" data-reveal>
+          <p>
+            <strong>Acompanhamento com transparência:</strong> os resultados serão acompanhados por indicadores como alcance, engajamento, visitas ao perfil, contatos e agendamentos. Não existe promessa de quantidade específica de seguidores ou pacientes, pois os resultados também dependem de fatores externos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 10 — ENCERRAMENTO
+         ==================================================================== -->
+    <section id="encerramento" class="closing" aria-labelledby="titulo-encerramento">
+      <div class="container">
+        <div class="closing__inner" data-reveal>
+          <div class="closing__ornament" aria-hidden="true">
+            <span class="palette-dots">
+              <span></span><span></span><span></span><span></span>
+            </span>
+          </div>
+
+          <h2 id="titulo-encerramento" class="closing__title">Uma nova fase começa com os primeiros passos.</h2>
+          <p class="closing__text">
+            A Sintonia Neural tem conhecimento, experiência e um propósito importante.
+          </p>
+          <p class="closing__text">
+            Nosso papel é ajudar essa história a chegar mais longe, com uma comunicação que represente sua essência e aproxime seu trabalho das pessoas.
+          </p>
+          <p class="closing__text">
+            Queremos que você tenha tranquilidade para cuidar dos seus pacientes enquanto cuidamos da presença digital da sua marca.
+          </p>
+
+          <div class="closing__cta-wrap">
+            <a
+              href="https://mpago.la/2MRixRv"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary"
+            >
+              <span>Quero começar meu projeto</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+            <p class="closing__payment-note">
+              Este botão direciona para o pagamento da Etapa 1 (implantação inicial — R$ 2.000,00) em ambiente externo, pelo Mercado Pago. As condições de parcelamento e o valor devem ser conferidos na página de pagamento antes da confirmação.
+            </p>
+          </div>
+
+          <div class="closing__signature">
+            <p class="closing__brand">Sintonia Neural</p>
+            <p class="closing__tagline">Ciência, tecnologia e cuidado integral.</p>
+            <p class="closing__dedicated">Proposta preparada especialmente para Rosane Menezes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container site-footer__inner">
+      <p>Proposta Digital · Sintonia Neural — Estruturação e Gestão Digital</p>
+      <div class="site-footer__actions">
+        <button type="button" class="footer-link" data-action="print">Imprimir ou salvar em PDF</button>
+        <a href="#inicio" class="footer-link">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de voltar ao topo -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Voltar ao início da página">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+    <span>Topo</span>
+  </button>
+
+  <script>
+/* ==========================================================================
+   Sintonia Neural — Proposta Digital
+   JavaScript puro e leve para navegação assistida, progresso de leitura,
+   botão de voltar ao topo e impressão em PDF.
+   ========================================================================== */
+
+(function () {
+  'use strict';
+
+  document.documentElement.classList.add('js-enabled');
+
+  var progressBar = document.getElementById('reading-progress-bar');
+  var backToTopBtn = document.getElementById('back-to-top');
+  var printButtons = document.querySelectorAll('[data-action="print"]');
+  var navLinks = document.querySelectorAll('.site-nav__link, .mobile-quicknav__link');
+  var trackedSections = document.querySelectorAll('section[id]');
+
+  /* 1. Impressão / Salvar como PDF */
+  printButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      window.print();
+    });
+  });
+
+  /* 2. Voltar ao topo */
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', function () {
+      window.scrollTo({
+        top: 0,
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+      });
+    });
+  }
+
+  /* 3. Progresso de leitura e visibilidade do botão voltar ao topo */
+  function handleScroll() {
+    var scrollTop = window.scrollY || document.documentElement.scrollTop;
+    var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var progress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+
+    if (progressBar) {
+      progressBar.style.width = progress.toFixed(1) + '%';
+    }
+
+    if (backToTopBtn) {
+      if (scrollTop > 420) {
+        backToTopBtn.classList.add('is-visible');
+      } else {
+        backToTopBtn.classList.remove('is-visible');
+      }
+    }
+  }
+
+  window.addEventListener('scroll', handleScroll, { passive: true });
+  handleScroll();
+
+  /* 4. Destaque da seção ativa na navegação */
+  if ('IntersectionObserver' in window && trackedSections.length > 0 && navLinks.length > 0) {
+    var sectionObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var currentId = '#' + entry.target.id;
+
+          navLinks.forEach(function (link) {
+            if (link.getAttribute('href') === currentId) {
+              link.classList.add('is-active');
+            } else {
+              link.classList.remove('is-active');
+            }
+          });
+        });
+      },
+      {
+        rootMargin: '-25% 0px -60% 0px',
+        threshold: 0
+      }
+    );
+
+    trackedSections.forEach(function (section) {
+      sectionObserver.observe(section);
+    });
+  }
+
+  /* 5. Revelação suave de blocos ao rolar (respeitando redução de movimento) */
+  var revealElements = document.querySelectorAll('[data-reveal]');
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+    revealElements.forEach(function (el) {
+      el.classList.add('is-revealed');
+    });
+  } else if (revealElements.length > 0) {
+    var revealObserver = new IntersectionObserver(
+      function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        rootMargin: '0px 0px -40px 0px',
+        threshold: 0.08
+      }
+    );
+
+    revealElements.forEach(function (el) {
+      revealObserver.observe(el);
+    });
+  }
+})();
+  </script>
+</body>
+</html>
